@@ -1,0 +1,20 @@
+[project]
+name = "voicepackagee"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Asadullah" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+voicepackagee = "voicepackagee:main"
+
+hell = "voicepackagee.main:hello"
+
+
+[build-system]
+requires = ["uv_build>=0.8.13,<0.9.0"]
+build-backend = "uv_build"

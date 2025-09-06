@@ -1,0 +1,15 @@
+[project]
+name = "myfirstapp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "openai-agents>=0.2.11",
+]
+
+[tool.uv.workspace]
+members = [
+    "voicepackagee",
+    "my-first-agent",
+]
